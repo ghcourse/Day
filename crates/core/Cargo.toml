@@ -1,0 +1,24 @@
+[package]
+name = "daybreak-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Core engine for Daybreak: local-first storage, planning, triage, AI providers and integrations."
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+chrono.workspace = true
+uuid.workspace = true
+rusqlite.workspace = true
+reqwest.workspace = true
+tokio.workspace = true
+keyring.workspace = true
+walkdir.workspace = true
+dirs.workspace = true
+log.workspace = true
+
+[dev-dependencies]
+tempfile = "3"

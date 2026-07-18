@@ -1,0 +1,25 @@
+[package]
+name = "daybreak"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Daybreak — your day, planned privately. Local-first AI day planner for macOS and Windows."
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+daybreak-core = { path = "../crates/core" }
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tauri-plugin-opener = "2"
+serde.workspace = true
+serde_json.workspace = true
+chrono.workspace = true
+log.workspace = true
+env_logger = "0.11"
+
+[lib]
+name = "daybreak_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
